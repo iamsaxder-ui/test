@@ -1,0 +1,33 @@
+.card {
+  width: 200px; /*para agranda el div*/
+  padding: 20px; /*para agranda el div*/
+  background-color: #ffffff;
+  border-radius: 10px; /*para poner el borde redondo*/
+  text-align: center; /*para centrar el cs35*/
+  overflow: hidden; /* IMPORTANTE: esconde la imagen */
+  transition:  0.4s; /*transicion suave*/
+  border: 1px solid #000000; /*color y tamño del borde*/
+ 
+}
+
+/* Estado inicial del contenedor de la imagen */
+.content {
+  max-height: 0; /*contrae a lo minimo el contenido*/
+ opacity: 0;/*hace invisible el contenido*/
+  transition:  0.4s; /*hace que la imagen aparesca lento*/
+}
+
+.content img {
+  width: 100%; /*centra la imagen en el tamaño adecuado*/
+  border-radius: 10px; /*redondea la imagen*/
+}
+
+/* Efecto Hover */
+.card:hover {
+  background-color: #e0e0e0;
+}
+
+.card:hover .content {
+  max-height: 200px; /* Un valor lo suficientemente alto para mostrar la imagen */
+ opacity: 1; /*hace que la foto aparezca cuando el hover se activa*/
+}

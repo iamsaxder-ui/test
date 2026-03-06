@@ -9,8 +9,8 @@ body{
 
 
 :root{
-    --main-color: #000000;
-    --secondary-color: #100457;
+    --main-color: #4c004e;
+    --secondary-color: #000000;
     --orange: #ffffff;
     --black: #000000;
     --gray: #30364f;
@@ -99,7 +99,7 @@ p{
     /*footer*/
 }
 .footer{
-    background-color: var(--black);
+    background-color: var(--main-color);
     display: grid;
     grid-template-columns: auto auto auto auto;
     padding: auto;
