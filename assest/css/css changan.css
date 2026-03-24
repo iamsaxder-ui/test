@@ -76,6 +76,7 @@ padding-top: 10px;
 
 .col ul li{
 list-style: none;
+padding: 10px;
 
 
 }
@@ -88,14 +89,13 @@ list-style: none;
     max-width: 250px;  /* Ajusta este valor (200px, 150px) según el tamaño que desees */
     height: auto;      /* Mantiene la proporción original */
     transition: transform 0.3s ease; /* Opcional: efecto suave al pasar el mouse */
+    
 }
 
 /* Efecto opcional al pasar el mouse */
 .cars img:hover {
     transform: scale(1.05);
 }
-
-
 
 
 /*servicio*/
@@ -166,7 +166,7 @@ gap: 15px;
     color: var(--white);
     
 }
-/*contacto*/
+/*contacto*//*contacto*/
 .title-header{
     background-color: var(--secondary-color);
     color: var(--white);
@@ -237,4 +237,3 @@ input[type="submit"]:hover{
 .col{
     padding: 30px 30px ;
 }
-
