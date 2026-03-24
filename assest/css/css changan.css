@@ -1,27 +1,33 @@
-@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 body{
-     font-family: "Comic Neue", cursive;
-  font-weight: 300px;
+    
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100px;
   font-style: normal;
+
+
   padding: 0px;
   margin: 0px;
 }
 
 
 :root{
-    --main-color: #4c004e;
-    --secondary-color: #000000;
+    --main-color: #afaaf7;
+    --secondary-color: #51539c;
     --orange: #ffffff;
     --black: #000000;
     --gray: #30364f;
     --white: #ffffff;
     --dark-gray: #414040;
+    --letras: #cccccc;
 }
 .color{
     background-color:var(--orange);
 }
 .nav{
-    background-color:var(--main-color);
+    background: #020024;
+background: linear-gradient(317deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
     margin: 0px;
    
 
@@ -39,9 +45,9 @@ body{
     list-style: none;
     text-decoration: none ;
     transition:  0.3s;
-    font-size: 20px;
+    font-size: 15px;
     text-transform: uppercase;
-    padding: 18px;
+    padding: 10px;
 }
 
 .nav ul li  :hover{
@@ -66,24 +72,40 @@ padding-top: 10px;
 .img-responsive{
     width: 600px;
 }
+
+
 .col ul li{
 list-style: none;
+
+
 }
+.cars{
+    text-decoration: none;
+    color: #000000;
+}
+.cars img {
+    width: 100%;       /* Obliga a la imagen a no salirse de su contenedor */
+    max-width: 250px;  /* Ajusta este valor (200px, 150px) según el tamaño que desees */
+    height: auto;      /* Mantiene la proporción original */
+    transition: transform 0.3s ease; /* Opcional: efecto suave al pasar el mouse */
+}
+
+/* Efecto opcional al pasar el mouse */
+.cars img:hover {
+    transform: scale(1.05);
+}
+
+
+
 
 /*servicio*/
 
 .servicios {
 display: grid;
 grid-template-columns: 1fr 1fr 1fr;   
-gap: 20px;
-row-gap: 20px;
+gap: 10px;
 padding: 50px 15px;
-}
-.servicios .col{
-    border: 1px solid var(--gray);
-    border-radius: 5px;
-    padding: 10px;
-}
+column-gap: 0px;}
 
 
 .center{
@@ -99,29 +121,32 @@ p{
     /*footer*/
 }
 .footer{
-    background-color: var(--main-color);
+    background: #020024;
+background: linear-gradient(317deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
     display: grid;
     grid-template-columns: auto auto auto auto;
     padding: auto;
+
+
    
     
 }
 .footer ul li, ul li a{
     list-style-type:none;
     text-decoration: none;
-    color:var(--white)
+    color:var(--letras)
 }
 .logo-footer{
     width: 154px;
 }
 .footer h3{
-color: var(--secondary-color);
+color: var(--letras);
 font-size: 1.6rem;
 font-weight: 900;
 
 }
 .footer p{
-    color: var(--white);
+    color: var(--letras);
 }
 .social-icons{
 display: flex;
@@ -212,3 +237,4 @@ input[type="submit"]:hover{
 .col{
     padding: 30px 30px ;
 }
+
